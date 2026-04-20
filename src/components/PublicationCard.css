@@ -1,0 +1,89 @@
+.pub-card {
+  display: flex;
+  gap: 28px;
+  padding: 28px 0;
+  border-bottom: 1px solid rgba(245,242,236,0.1);
+  transition: background 0.2s;
+}
+
+.pub-card:first-child { border-top: 1px solid rgba(245,242,236,0.1); }
+
+.pub-card:hover .pub-title { color: var(--gold-light); }
+
+.pub-number {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--gold);
+  opacity: 0.7;
+  flex-shrink: 0;
+  margin-top: 4px;
+  min-width: 28px;
+}
+
+.pub-content { flex: 1; }
+
+.pub-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.pub-journal {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+  opacity: 0.9;
+}
+
+.pub-if {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  padding: 3px 9px;
+  background: rgba(201,168,76,0.15);
+  border: 1px solid rgba(201,168,76,0.25);
+  border-radius: 100px;
+  color: var(--gold-light);
+}
+
+.pub-year {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  color: rgba(245,242,236,0.45);
+  margin-left: auto;
+}
+
+.pub-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--paper);
+  line-height: 1.45;
+  margin-bottom: 8px;
+  transition: color 0.2s;
+}
+
+.pub-authors {
+  font-size: 0.82rem;
+  color: rgba(245,242,236,0.55);
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.pub-doi {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.72rem;
+  color: rgba(245,242,236,0.4);
+  transition: color 0.2s;
+  word-break: break-all;
+}
+
+.pub-doi:hover { color: var(--gold); }
+
+@media (max-width: 600px) {
+  .pub-number { display: none; }
+  .pub-card { padding: 20px 0; }
+}
